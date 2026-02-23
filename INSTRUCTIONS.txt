@@ -1,0 +1,25 @@
+HOW TO VIEW THE WEBSITE
+=======================
+
+Because this is a modern web application (built with React and Vite), you cannot simply open the "index.html" file in your browser. You must run a local development server.
+
+Follow these steps:
+
+1.  INSTALL NODE.JS
+    -   Go to: https://nodejs.org/
+    -   Download and install the "LTS" (Long Term Support) version.
+    -   Follow the installer prompts (accept defaults).
+    -   IMPORTANT: After installing, you must RESTART your terminal (or VS Code) for the changes to take effect.
+
+2.  INSTALL DEPENDENCIES
+    -   Open a terminal in this "fragrance-collector" folder.
+    -   Run the command:
+        npm install
+
+3.  START THE SERVER
+    -   Run the command:
+        npm run dev
+
+4.  VIEW IN BROWSER
+    -   The terminal will show a link, usually: http://localhost:5173
+    -   Control+Click that link to open the website.
